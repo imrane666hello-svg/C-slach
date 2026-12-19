@@ -1,0 +1,14 @@
+new Struct [question_and_answers] {
+    "world_population ?" : "8 Billion",
+    "Capital of morroco ?" : "Rabat",
+    "inverse function of ln ?" : "exp(x)";
+};
+
+for each_item[i] in question_and_answers do {
+    var answer:str = uinput(question_and_answers.idx[i].key());
+    if (var(answer) == question_and_answers.idx[i].value()) then {
+        output("Correct");
+    }; else then {
+        output("False");
+    };
+};

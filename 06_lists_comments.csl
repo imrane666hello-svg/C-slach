@@ -1,0 +1,10 @@
+new List(my_list) = [2, 8, 6];
+
+//**
+now we want to do a loop
+HIP HOP
+**//
+
+for each_item[i] in my_list do { /* i counter for each item in the list */
+    output(my_list.idx[i]);
+};
