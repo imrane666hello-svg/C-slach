@@ -1,0 +1,17 @@
+@import "math/calculus";
+
+// Derivatives
+output(first_der(3x² + 2x));
+
+// Indefinite & Definite Integrals
+output(integral(3x² + 2x));
+output(integral(x², 0, 3));
+
+// Simple / Linear Equation
+output(eq(2x + 4 = 10));
+
+// Quadratic Equation
+output(qeq(x² - 5x + 6 = 0));
+
+// Polynomial Equation (cubic with 3 real roots: 1, 2, 3)
+output(peq(x³ - 6x² + 11x - 6 = 0));

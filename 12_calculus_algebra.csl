@@ -1,0 +1,4 @@
+@import "math/calculus";
+
+output(first_der(3x² + 2x));
+output(qeq(x² - 5x + 6 = 0));

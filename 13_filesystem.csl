@@ -1,0 +1,5 @@
+@import "filesystem/";
+
+fs.get("/tmp/csl_note.txt").write("Hello from C/");
+var content:str = fs.get("/tmp/csl_note.txt").content();
+output(var(content));
