@@ -1,0 +1,15 @@
+@import "gui";
+
+var greeting:str = "Hello from var(greeting)!";
+
+func say_hello() {
+    output("Hello from C/ Button!");
+};
+
+@main Window(name: "Aligned App", icon: NULL) {
+    @form
+    Label(var(greeting), font:SegoeUI.bold, id:greet_lbl, color:"#22c55e", size:18, for:input_id, align:center);
+    Button(value:"Say Hello", icon:NULL, onclick:say_hello(), bgcolor:"#22c55e", font:SegoeUI.bold, color:"#ffffff", hover:"#16a34a", transition:150ms, border_radius:12, align:right);
+    Button(value:"Close", icon:NULL, onclick:close, bgcolor:"#ef4444", font:SegoeUI.bold, color:"#ffffff", hover:"#dc2626", transition:150ms, border_radius:8, align:left);
+    @endform
+};

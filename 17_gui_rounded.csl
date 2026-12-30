@@ -1,0 +1,19 @@
+@import "gui";
+
+var status_msg:str;
+var title_txt:str = "Rounded C/ Components";
+
+func say_clicked() {
+    output("Clicked rounded button!");
+};
+
+@main Window(name: "Border Radius Showcase", icon: NULL, bgcolor: "#0f172a", border_radius: 16, width: 540, height: 390) {
+    @form(bgcolor: "#1e293b", border_radius: 18)
+    Label(var(title_txt), font:SegoeUI.bold, color:"#38bdf8", bgcolor:"#0f172a", size:18, align:center, border_radius:12, padding:10);
+    Label(vi("Initial status: ${var(status_msg)}"), color:"#cbd5e1", size:13, align:center);
+    Input(id:user_name, placeholder:"Rounded input field...", border_radius:14, width:300, height:38);
+    Button(value:"Pill Button (r=20)", icon:NULL, onclick:say_clicked(), bgcolor:"#22c55e", font:SegoeUI.bold, color:"#052e16", hover:"#16a34a", transition:150ms, border_radius:20, width:210, height:40, align:center);
+    Button(value:"Square Button (r=0)", icon:NULL, onclick:say_clicked(), bgcolor:"#3b82f6", font:SegoeUI.bold, color:"#ffffff", hover:"#2563eb", transition:120ms, border_radius:0, width:210, height:38, align:center);
+    Button(value:"Close (r=12)", icon:NULL, onclick:close, bgcolor:"#ef4444", font:SegoeUI.bold, color:"#ffffff", hover:"#dc2626", transition:150ms, border_radius:12, width:160, height:38, align:right);
+    @endform
+};

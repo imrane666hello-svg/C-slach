@@ -1,0 +1,7 @@
+var score:int = uinput("Write Score: ");
+
+if (bigger(score, 50)) then {
+    output("Pass");
+}; else then {
+    output("Fail");
+};

@@ -1,0 +1,4 @@
+# Required for the CustomTkinter IDE (csl_ide.py) and modern rounded GUI widgets.
+# Core Python interpreter & math/calculus/filesystem libs have ZERO dependencies
+# (and GUI automatically falls back to built-in Tkinter with rounded canvas buttons).
+customtkinter>=5.2.0

@@ -1,0 +1,35 @@
+// Empty typed declarations, NULL, undefined, type(), and sizeof()
+
+var empty_int:int;
+var empty_str:str;
+var empty_dbl:double;
+var explicit_null:str = NULL;
+var explicit_undef:int = undefined;
+var greeting:str = "Hello";
+var pi_val:double = 3.14;
+var flag:bool = true;
+
+output(vi("empty_int = ${var(empty_int)} (${type(empty_int)}, ${sizeof(empty_int)}B)"));
+output(vi("empty_str = ${var(empty_str)} (${type(empty_str)}, ${sizeof(empty_str)}B)"));
+output(vi("empty_dbl = ${var(empty_dbl)} (${type(empty_dbl)}, ${sizeof(empty_dbl)}B)"));
+output(vi("explicit_null = ${var(explicit_null)} (${type(explicit_null)}, ${sizeof(explicit_null)}B)"));
+output(vi("explicit_undef = ${var(explicit_undef)} (${type(explicit_undef)}, ${sizeof(explicit_undef)}B)"));
+output(vi("greeting = ${var(greeting)} (${type(greeting)}, ${sizeof(greeting)}B)"));
+output(vi("pi_val = ${var(pi_val)} (${type(pi_val)}, ${sizeof(pi_val)}B)"));
+output(vi("flag = ${var(flag)} (${type(flag)}, ${sizeof(flag)}B)"));
+
+output(vi("empty_int == undefined: ${equals(empty_int, undefined)}"));
+output(vi("empty_int == NULL: ${equals(empty_int, NULL)}"));
+output(vi("NULL == NULL: ${equals(NULL, NULL)}"));
+output(vi("NULL == undefined: ${equals(NULL, undefined)}"));
+output(vi("is_undefined(empty_int): ${is_undefined(empty_int)}"));
+output(vi("is_null(explicit_null): ${is_null(explicit_null)}"));
+
+if (var(empty_int) == undefined) then {
+    empty_int = 42;
+};
+
+output(vi("After assigning: empty_int = ${var(empty_int)} (${type(empty_int)}, ${sizeof(empty_int)}B)"));
+
+empty_int = NULL;
+output(vi("After setting NULL: empty_int = ${var(empty_int)} (${type(empty_int)}, ${sizeof(empty_int)}B)"));

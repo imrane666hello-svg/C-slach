@@ -1,0 +1,7 @@
+@import "math/expressions/";
+
+func circle_area(r:double) {
+    return eval_expr[πr²];
+};
+
+output(circle_area(4));

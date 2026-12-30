@@ -1,0 +1,7 @@
+var name:str = "Bob";
+var num:int = 27;
+var color:rgb(22, 99, 66);
+
+output(vi("Hello, name is ${var(name)} and age ${var(num)} and color ${var(color)}"));
+output(color.to_hex());
+output(color.to_hsv());

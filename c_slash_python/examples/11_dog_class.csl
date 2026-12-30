@@ -1,0 +1,10 @@
+class Dog() {
+    func __init__(self, name:str) {
+        name.instantiate(self);
+    };
+    func bark(self) {
+        return [vi "${self[name]} says Woof!"];
+    };
+};
+
+output(Dog("Rex").bark());

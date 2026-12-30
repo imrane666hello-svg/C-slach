@@ -1,0 +1,11 @@
+@import "gui";
+
+@main Window(name: "TextBox Demo", icon: NULL, bgcolor: "#0f172a", border_radius: 14, width: 520, height: 420) {
+    @form(bgcolor: "#1e293b", border_radius: 16)
+    Label("Limited TextBox (maxcol: 20, maxrow: 4)", font:SegoeUI.bold, color:"#38bdf8", size:15, align:center);
+    TextBox(width:380, height:110, maxcol:20, maxrow:4, border_radius:10);
+    Label("Default TextBox (all properties omitted)", color:"#cbd5e1", size:13, align:center);
+    TextBox();
+    Button(value:"Close", icon:NULL, onclick:close, bgcolor:"#ef4444", font:SegoeUI.bold, color:"#ffffff", hover:"#dc2626", border_radius:10, align:right);
+    @endform
+};

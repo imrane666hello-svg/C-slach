@@ -1,0 +1,8 @@
+var a:int = uinput("number a: ");
+var b:int = uinput("number b: ");
+
+try "ari(var(a) / var(b))" {
+    catch DivisionByZeroErr {
+        output("cannot divide by zero;");
+    };
+};

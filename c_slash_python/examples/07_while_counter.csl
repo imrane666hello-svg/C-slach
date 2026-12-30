@@ -1,0 +1,6 @@
+new counter[i = 1];
+while (bigger(3, i)) do {
+    output(i);
+};
+
+output("Go!");

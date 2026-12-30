@@ -1,0 +1,5 @@
+for (var i:int = 1; [(smaller or equals)(var(i), 5)], inc(i, 1)) {
+    output(var(i));
+    output(var(i).to_hex());
+    output(var(i).to_bin());
+};

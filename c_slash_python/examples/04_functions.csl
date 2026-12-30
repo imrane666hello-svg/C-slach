@@ -1,0 +1,10 @@
+func add(a:int, b:int) {
+    return [var(a) + var(b)];
+};
+
+func double_val(x:int) {
+    return [var(x) * 2];
+};
+
+output(add(5, 7));
+output(double_val(6));
